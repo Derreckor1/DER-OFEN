@@ -1,0 +1,28 @@
+name: "Feature request / Verbesserungsvorschlag"
+description: "Suggest an improvement. / Eine Idee einreichen."
+title: "[Idea] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public issue. Remove private data. / Öffentlich. Bitte private Daten entfernen."
+  - type: textarea
+    id: problem
+    attributes:
+      label: "Use case / Anwendungsfall"
+      description: "What would you like to achieve? / Was möchtest du erreichen?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: "Proposed change / Vorschlag"
+      description: "Describe the desired behavior. / Wie soll es funktionieren?"
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: "Alternatives / Alternativen"
+      description: "What have you tried? / Was hast du bereits probiert?"
+    validations:
+      required: false

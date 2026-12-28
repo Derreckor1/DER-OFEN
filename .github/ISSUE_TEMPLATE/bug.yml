@@ -1,0 +1,49 @@
+name: "Bug report / Fehler melden"
+description: "Report a reproducible problem or crash. / Fehler oder Absturz melden."
+title: "[Bug] "
+body:
+  - type: markdown
+    attributes:
+      value: "Public issue. Remove private data. / Öffentlich. Bitte private Daten entfernen."
+  - type: input
+    id: version
+    attributes:
+      label: "DER OFEN version / Modversion"
+      description: "Exact version or JAR name / Genaue Version oder JAR-Name"
+    validations:
+      required: true
+  - type: input
+    id: env
+    attributes:
+      label: "Environment / Umgebung"
+      description: "Minecraft, NeoForge, modpack and version, singleplayer or server / Modpack mit Version, Einzelspieler oder Server"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: "Steps to reproduce / Schritte zum Nachstellen"
+      description: "Include dimensions, modules and port settings if relevant. / Bei Bedarf Größe, Module und Porteinstellungen angeben."
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: "Expected result / Erwartetes Verhalten"
+      description: "What should happen? / Was sollte passieren?"
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: "Actual result / Beobachtung"
+      description: "What happened instead? / Was ist passiert?"
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: "Evidence / Belege"
+      description: "Redacted log excerpt or screenshot / Bereinigter Logauszug oder Screenshot"
+    validations:
+      required: false
